@@ -4,9 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Infofrankrijk Funnel Manager v32</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts/fonts.css">
 
 <style>
     :root {
@@ -1076,7 +1074,7 @@ function generateCode(mode) {
     const hasTeaserItems = appData.table.some(r => r.type !== 'header' && r.sub && !r.vis && (r.teaser || r.youtube));
     
     const css = `<style>
-@import url('https://fonts.googleapis.com/css2?family=Mulish:wght@400;700&family=Poppins:wght@600;700&display=swap');
+@import url('fonts/fonts.css');
 .if-onboard{font-family:'Mulish',sans-serif;max-width:1100px;margin:0 auto;color:#333;line-height:1.8}
 .if-onboard *{box-sizing:border-box}
 .if-onboard h1,.if-onboard h2,.if-onboard h3,.if-onboard th{font-family:'Poppins',sans-serif}

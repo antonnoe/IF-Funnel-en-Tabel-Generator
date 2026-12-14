@@ -17,11 +17,11 @@ Niet in de repo vastgelegd.
 
 ## Techniek
 
-Eén HTML-pagina met inline CSS en JavaScript, geen package.json, geen build. Gebruikt localStorage in de browser. Lettertypen Mulish en Poppins via Google Fonts.
+Eén HTML-pagina met inline CSS en JavaScript, geen package.json, geen build. Gebruikt localStorage in de browser. Lettertypen Mulish en Poppins zelf gehost (fonts/, sinds 14-12-2026).
 
 ## Externe diensten en namen van omgevingsvariabelen
 
-Geen eigen diensten en geen omgevingsvariabelen. De pagina verwijst naar infofrankrijk.com (aanmelden en abonnement), YouTube-embeds en Google Fonts.
+Geen eigen diensten en geen omgevingsvariabelen. De pagina verwijst naar infofrankrijk.com (aanmelden en abonnement), YouTube-embeds.
 
 ## Hoe het live gaat
 
